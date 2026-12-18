@@ -6,3 +6,5 @@
 - 🌍 **Multilingual:** Fluent in 2 languages and actively learning 2 more (4 languages total).
 - 🎓 Holding international certifications in programming & continuously leveling up my skills.
 - ✨ Driven by a simple dream: to create meaningful projects and become **someone's favorite developer**.
+- I am still a school student; I am not currently pursuing a university major.
+- My personal Instagram account username is athenaqora
